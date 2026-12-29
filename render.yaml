@@ -1,7 +1,7 @@
 # ══════════════════════════════════════════
 # PCE-Agencia — Render Blueprint (Free Tier)
 # ══════════════════════════════════════════
-# Deploy: Dashboard → New → Blueprint → connect repo dhardi007/PCE-Agencia
+# Deploy: Dashboard → New → Blueprint → connect repo dizzi1222/PCE-Agencia
 # Database: usa PostgreSQL externo (Neon/Supabase/Railway) y pon DATABASE_URL en env vars
 # https://render.com/docs/blueprint-spec
 
